@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-Blue900: hsl(209, 23%, 22%); /*(Dark Mode Elements)*/
+  --color-Blue950: hsl(207, 26%, 17%); /*(Dark Mode Background)*/
+  --color-Grey950: hsl(200, 15%, 8%); /*(Light Mode Text)*/
+  --color-Grey400: hsl(0, 0%, 50%); /*(Light Mode Input)*/
+  --color-Grey50: hsl(0, 0%, 99%); /*(Light Mode Background)*/
+  --color-White: hsl(0, 100%, 100%); /*(Dark Mode Text & Light Mode Elements)*/
+
+  /* Font */
+  --font-Nunito: "Nunito Sans", sans-serif;
+}
+
+body {
+  @apply font-Nunito;
+}
+
+button {
+  cursor: pointer;
+}
