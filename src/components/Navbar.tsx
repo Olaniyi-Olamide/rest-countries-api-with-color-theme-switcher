@@ -1,5 +1,4 @@
-//import MoonIcon from "../assets/icon-moon.svg";
-// import SunIcon from "../assets/icon-sun.svg";
+
 import { useCountries } from "../context/CountriesContext";
 import { MoonIcon } from "lucide-react";
 import { SunIcon } from "lucide-react";

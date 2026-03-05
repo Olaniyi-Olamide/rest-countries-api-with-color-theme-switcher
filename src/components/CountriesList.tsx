@@ -2,9 +2,7 @@ import { Spinner } from "./ui/spinner";
 import { useCountries } from "../context/CountriesContext";
 import { Link } from "react-router-dom";
 import CountryItem from "./CountryItem";
-//import Decoy from "../assets/Screenshot (123).png";
 
-//const URL = "https://restcountries.com/v3.1/all?fields=name,capital,currencies";
 
 function CountriesList() {
   const { loading, filteredCountry } = useCountries();

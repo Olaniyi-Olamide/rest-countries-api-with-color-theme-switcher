@@ -1,4 +1,3 @@
-// import SearchIcon from "../assets/search-outline.svg";
 import { useCountries } from "../context/CountriesContext";
 import { SearchIcon } from "lucide-react";
 
@@ -16,11 +15,6 @@ function SearchCountry() {
           type="submit"
         >
           <SearchIcon className="text-Grey400" />
-          {/* <img
-            src={SearchIcon}
-            alt="SearchIcon"
-            className="h-[2rem] w-[2rem]"
-          /> */}
         </button>
         <input
           type="text"
