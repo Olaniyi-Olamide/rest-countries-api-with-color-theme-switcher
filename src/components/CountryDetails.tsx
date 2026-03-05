@@ -50,12 +50,11 @@ function CountryDetails() {
 
   if (!country)
     return (
-      <div className="flex justify-center items-center dark:bg-Blue950 min-h[100vh]">
-        <Spinner className="size-8 w-[3rem] h-[3rem] md:w-[8rem] md:h-[8rem] mt-[6rem] text-Grey950 dark:text-White" />
+      <div className="flex justify-center items-center dark:bg-Blue950 min-h-[100vh]">
+        <Spinner className="size-8 w-[3rem] h-[3rem] md:w-[8rem] md:h-[8rem] mt-[4rem] text-Grey950 dark:text-White" />
       </div>
     );
 
-  // const { languages } = country;
   const nativeNames =
     Object.values(country.name.nativeName ?? {})
       .map((names) => names.common)
