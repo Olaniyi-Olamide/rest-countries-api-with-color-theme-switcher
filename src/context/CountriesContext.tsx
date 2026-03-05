@@ -45,9 +45,7 @@ function CountriesProvider({ children }: Prop) {
           "https://restcountries.com/v3.1/all?fields=name,capital,region,flags,population,cca3"
         );
         const data = await res.json();
-        // console.log(data);
 
-        console.log(data);
         setCountries(data);
         setLoading(false);
       }
