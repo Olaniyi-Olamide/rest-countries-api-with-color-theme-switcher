@@ -1,12 +1,16 @@
-// type Props = {
-//   name: { common: string };
-//   flags: { png: string; alt: string };
-//   population: string;
-//   region: string;
-//   capital: string[];
-// }
+type Country = {
+  name: { common: string };
+  flags: { png: string; alt: string };
+  population: string;
+  region: string;
+  capital: string[];
+};
 
-function CountryItem({ data }) {
+interface Props {
+  data: Country;
+}
+
+function CountryItem({ data }: Props) {
   return (
     <>
       <li key={data.flags.png}>
